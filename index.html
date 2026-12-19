@@ -1065,9 +1065,10 @@ header nav button {
     border-color: #8BC9EF;
 }
 
-#Pituduh.st li:nth-child(3) {
-    background: #FFF0D6;
-    border-color: #F2C477;
+#Pituduh .st li:nth-child(3) {
+    background: #FFF0D6 !important;
+    border-color: #F2C477 !important;
+    color: #303030 !important;
 }
 
 #Pituduh .st li:nth-child(4) {
@@ -1217,7 +1218,7 @@ header nav button {
 /* Judul E-Materi */
 #E-Materi .ban h2 {
     font-size: 24px;
-    color: #315f45;
+    color: #a9881d;
 }
 
 /* Kartu Flipbook dan Tuladha Video */
@@ -1451,6 +1452,225 @@ header nav button {
 
     #materi .Analisis.struktur-grid > .struktur-item:nth-child(3) {
         grid-column: auto;
+    }
+}
+
+/* ==========================================
+   FIX FONT DARK MODE - SINAU PAWARTA
+   ========================================== */
+
+/* MODE GELAP */
+@media (prefers-color-scheme: dark) {
+
+    :root:not([data-theme="light"]) {
+
+        /* BERANDA */
+        #beranda .ban h2,
+        #beranda .ban + p {
+            color: var(--ink) !important;
+        }
+
+        /* KARTU UNSUR PAWARTA */
+#beranda .g .fc {
+    background: #E3F4DF !important;
+}
+
+#beranda .g .fc b {
+    color: #24583D !important;
+    -webkit-text-fill-color: #24583D !important;
+}
+
+#beranda .g .fc .bk {
+    color: #303030 !important;
+    -webkit-text-fill-color: #303030 !important;
+}
+
+#beranda .g .fc .h {
+    color: #9A6A20 !important;
+}
+
+        /* PITUDUH */
+        #Pituduh .ban h2 {
+            color: var(--ink) !important;
+        }
+
+        #Pituduh .st li {
+            color: #303030 !important;
+        }
+
+        #Pituduh .st li span {
+            color: #303030 !important;
+        }
+
+        /* MATERI */
+        #materi .ban h2,
+        #materi > p {
+            color: var(--ink) !important;
+        }
+
+        #materi .ac {
+            color: var(--ink) !important;
+        }
+
+        #materi .ac h3 {
+            color: var(--br) !important;
+        }
+
+        /* Kotak materi pastel */
+        #materi .ciri-item,
+        #materi .unsur-item,
+        #materi .struktur-item,
+        #materi .Langkah-Langkah-item,
+        #materi .Ngandharake-item .isi-card,
+        #materi .Ngandharake-item .tuladha-card,
+        #materi .Analisis.struktur-item {
+            color: #303030 !important;
+        }
+
+        #materi .ciri-item span,
+        #materi .unsur-item span,
+        #materi .struktur-item span,
+        #materi .Langkah-Langkah-item span,
+        #materi .isi-card p,
+        #materi .isi-card li,
+        #materi .tuladha-card p,
+        #materi .Analisis.struktur-item span {
+            color: #303030 !important;
+        }
+
+        /* Pilihan materi */
+        #materi .ops .op p {
+            color: #303030 !important;
+        }
+
+        /* ASSESSMENT */
+#assessment .ban h2 {
+    color: var(--ink) !important;
+}
+
+/* Langkah-langkah nomor 1 sampai 4 */
+#assessment .Langkah-Langkah p {
+    color: #303030 !important;
+    -webkit-text-fill-color: #303030 !important;
+}
+
+/* Kartu Pengumpulan, Template, dan Spin Wheel */
+#assessment .g .card h3,
+#assessment .g .card p {
+    color: #303030 !important;
+}
+
+        /* RUBRIK PENILAIAN */
+        #rubrik .ban h2 {
+            color: var(--ink) !important;
+        }
+
+        #rubrik .card h3,
+        #rubrik .card p {
+            color: #303030 !important;
+        }
+
+    }
+}
+
+/* DARK MODE MANUAL */
+:root[data-theme="dark"] {
+
+    /* BERANDA */
+    #beranda .ban h2,
+    #beranda .ban + p {
+        color: var(--ink) !important;
+    }
+
+    /* KARTU UNSUR PAWARTA */
+#beranda .g .fc {
+    background: #E3F4DF !important;
+    background-color: #E3F4DF !important;
+}
+
+#beranda .g .fc b {
+    color: #24583D !important;
+    -webkit-text-fill-color: #24583D !important;
+}
+
+#beranda .g .fc .bk {
+    color: #303030 !important;
+    -webkit-text-fill-color: #303030 !important;
+}
+
+#beranda .g .fc .h {
+    color: #9A6A20 !important;
+}
+    /* PITUDUH */
+    #Pituduh .ban h2 {
+        color: var(--ink) !important;
+    }
+
+    #Pituduh .st li,
+    #Pituduh .st li span {
+        color: #303030 !important;
+    }
+
+    /* MATERI */
+    #materi .ban h2,
+    #materi > p {
+        color: var(--ink) !important;
+    }
+
+    #materi .ac {
+        color: var(--ink) !important;
+    }
+
+    #materi .ac h3 {
+        color: var(--br) !important;
+    }
+
+    #materi .ciri-item,
+    #materi .unsur-item,
+    #materi .struktur-item,
+    #materi .Langkah-Langkah-item,
+    #materi .Ngandharake-item .isi-card,
+    #materi .Ngandharake-item .tuladha-card,
+    #materi .Analisis.struktur-item {
+        color: #303030 !important;
+    }
+
+    #materi .ciri-item span,
+    #materi .unsur-item span,
+    #materi .struktur-item span,
+    #materi .Langkah-Langkah-item span,
+    #materi .isi-card p,
+    #materi .isi-card li,
+    #materi .tuladha-card p,
+    #materi .Analisis.struktur-item span,
+    #materi .ops .op p {
+        color: #303030 !important;
+    }
+
+    /* ASSESSMENT */
+    #assessment .ban h2 {
+        color: var(--ink) !important;
+    }
+
+    /* WARNA TEKS LANGKAH-LANGKAH */
+#assessment .card.Langkah-Langkah p {
+    color: #303030 !important;
+    -webkit-text-fill-color: #303030 !important;
+}
+
+    #assessment .g .card h3,
+    #assessment .g .card p {
+        color: #303030 !important;
+    }
+
+    /* RUBRIK PENILAIAN */
+    #rubrik .ban h2 {
+        color: var(--ink) !important;
+    }
+
+    #rubrik .card h3,
+    #rubrik .card p {
+        color: #303030 !important;
     }
 }
 
@@ -2079,8 +2299,8 @@ Bagean “ngawontenaken pagelaran seni Jawa” saged dipunparingi penekanan amar
 
 <section  class="sec" id="E-Materi">
 <div class="ban rv"><h2 data-e data-x>E-Materi</h2><div class="ed-img z sway" data-w="gun"></div></div>
-<div class="card lc rv" style="max-width:420px;margin:auto"><div class="ic ed-img n">📔</div><h3 data-e>Flipbook</h3><p data-e>Buka materi lewat link menika</p><a class="btn lk" href="https://online.flippingbook.com/view/200916884/" target="_blank" rel="noopener"><span data-e>Buka Flipbook</span></a><br><button class="ge ed-only">✎ Ganti link</button></div>
-<div class="card lc rv"><div class="ic ed-img n">🎬</div><h3 data-e>Tuladha Video</h3><p data-e>Mangga mirsani video tuladha supados langkung cetha anggenipun nindakaken tugas.</p><a class="btn lk" href="https://drive.google.com/drive/folders/1mn5D3U1AjzTEcJ6b77j4VjMRKi4x-lCu" target="_blank" rel="noopener"><span data-e>Buka Tuladha Video</span></a><br><button class="ge ed-only">✎ Ganti link</button></div>
+<div class="card lc rv" style="max-width:420px;margin:auto"><div class="ic ed-img n">📔</div><h3 data-e>Flipbook</h3><p data-e>Buka materi lewat link menika</p><a class="btn lk" href="https://flipbookmaker.co/v/74tgVSf88Z" target="_blank" rel="noopener"><span data-e>Buka Flipbook</span></a><br><button class="ge ed-only">✎ Ganti link</button></div>
+<div class="card lc rv"><div class="ic ed-img n">🎬</div><h3 data-e>Tuladha Video</h3><p data-e>Mangga mirsani video tuladha supados langkung cetha anggenipun nindakaken tugas.</p><a class="btn lk" href="https://youtu.be/8VVls-fkZeM?is=G_cx1O7NKU50pa59" target="_blank" rel="noopener"><span data-e>Buka Tuladha Video</span></a><br><button class="ge ed-only">✎ Ganti link</button></div>
 </div>
 </section>
 
